@@ -1,0 +1,21 @@
+{
+  "name": "transaction-exporter",
+  "version": "1.0.0",
+  "description": "Fetch transactions for a wallet via the Etherscan API and export them to a CSV file",
+  "author": "alain.linea.eth",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "fetch": "ts-node main.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "json2csv": "^6.0.0-alpha.2"
+  },
+  "devDependencies": {
+    "@types/json2csv": "^5.0.7",
+    "@types/node": "^22.13.5",
+    "ts-node": "^10.9.2"
+  }
+}
